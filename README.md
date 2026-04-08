@@ -2,6 +2,8 @@
 
 A customer-facing robotic system built on the **Quanser QArm** that listens to a user's spoken request, uses computer vision to identify available items, and autonomously retrieves the correct one.
 
+Video link: https://youtu.be/xKzFN9P7FqU?si=os6ItwPOQRQfsVeg
+
 ## Overview
 
 Healbot combines speech recognition, YOLO-based object detection, and LLM reasoning into a single intent-to-action pipeline:
